@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>6 bài tập | Portfolio Kỹ thuật số – Thiều Thị Phương Anh</title>
+<meta name="description" content="Sáu bài tập của Thiều Thị Phương Anh: quản lý tệp, tìm kiếm học thuật về Quan họ, viết prompt, cộng tác trực tuyến, infographic Đông Hồ với AI và nguyên tắc dùng AI có trách nhiệm.">
+<meta name="theme-color" content="#f6f5f1">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:wght@600&family=Quicksand:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Bỏ qua điều hướng</a>
+
+<header class="site-header">
+  <div class="site-header__inner">
+    <a class="brand" href="index.html">Phương Anh</a>
+    <nav class="nav" aria-label="Điều hướng chính">
+      <a href="index.html">Giới thiệu</a>
+      <a href="bai-tap.html" aria-current="page">Bài tập</a>
+      <a href="tong-ket.html">Tổng kết</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="page-hero" aria-labelledby="page-title">
+    <div class="page-deco" aria-hidden="true">
+      <img class="flower flower--blue" src="assets/flower-blue.png" alt="" width="257" height="327">
+      <img class="flower flower--dark" src="assets/flower-dark.png" alt="" width="284" height="405">
+    </div>
+    <div class="container">
+      <img class="mascot" data-intro-art src="assets/penguin.png" alt="Chim cánh cụt đeo khăn quàng màu xanh bạc hà" width="268" height="274">
+      <p class="eyebrow" data-intro>Trang 2 · Các bài tập thành phần</p>
+      <h1 id="page-title" data-intro>Sáu bài tập, sáu kỹ năng số</h1>
+      <p class="lead" data-intro>Mỗi bài tập được biên tập lại thành một phần: mục tiêu, cách thực hiện, kết quả và điều rút ra. Báo cáo đầy đủ có thể mở ở dạng PDF.</p>
+      <nav class="chips" aria-label="Chuyển nhanh tới bài tập" data-intro>
+        <a class="chip" href="#bai-1">Bài 1 · Tệp &amp; thư mục</a>
+        <a class="chip" href="#bai-2">Bài 2 · Tìm kiếm học thuật</a>
+        <a class="chip" href="#bai-3">Bài 3 · Prompt</a>
+        <a class="chip" href="#bai-4">Bài 4 · Cộng tác</a>
+        <a class="chip" href="#bai-5">Bài 5 · Sáng tạo với AI</a>
+        <a class="chip" href="#bai-6">Bài 6 · AI có trách nhiệm</a>
+      </nav>
+    </div>
+  </section>
+
+  <div class="container section">
+
+    <!-- ============ BÀI 1 ============ -->
+    <article class="task card" id="bai-1" aria-labelledby="t1" data-reveal>
+      <header class="task__head">
+        <span class="task__badge" aria-hidden="true">1</span>
+        <div>
+          <h2 id="t1">Thao tác cơ bản với tệp tin và thư mục</h2>
+          <p class="task__source">Bài 1 · Mục 1.4 · Máy tính và các thiết bị ngoại vi · Lớp VNU1001 K70 12 · Nộp 17/10/2026</p>
+        </div>
+      </header>
+      <p class="task__goal"><strong>Mục tiêu:</strong> thực hành quản lý tệp và thư mục trên Windows, thiết lập cấu trúc thư mục rõ ràng và quy tắc đặt tên nhất quán.</p>
+      <div class="task__body grid grid--2">
+        <div class="stack">
+          <h3>Cấu trúc thư mục sau thực hành</h3>
+          <pre class="tree" aria-label="Sơ đồ cây thư mục"><code>New Volume (D:)/
+└── ThucHanh-ThieuThiPhuongAnh/
+    ├── TaiLieu/
+    │   └── GhiChuQuanTrong.txt   ← khôi phục từ Thùng rác
+    └── GhiChuQuanTrong.txt</code></pre>
+          <h3>Quy tắc đặt tên</h3>
+          <ul class="bullets">
+            <li>Tên thư mục thực hành gắn rõ nội dung và người thực hiện: <code>ThucHanh-HoTen</code>.</li>
+            <li>Tên tệp viết liền, không khoảng trắng, mỗi từ viết hoa chữ cái đầu: <code>GhiChuQuanTrong.txt</code>.</li>
+            <li>Thư mục con đặt theo công dụng (<code>TaiLieu</code>) thay vì lưu chung một chỗ.</li>
+          </ul>
+        </div>
+        <div class="stack">
+          <h3>12 thao tác đã thực hiện</h3>
+          <ol class="steps">
+            <li>Mở File Explorer bằng <code>Windows + E</code>.</li>
+            <li>Truy cập ổ đĩa không phải ổ hệ thống (ổ D:).</li>
+            <li>Tạo thư mục mới và đặt tên theo quy tắc.</li>
+            <li>Mở thư mục vừa tạo.</li>
+            <li>Tạo tệp văn bản <code>GhiChu.txt</code>.</li>
+            <li>Đổi tên thành <code>GhiChuQuanTrong.txt</code>.</li>
+            <li>Tạo thư mục con <code>TaiLieu</code>.</li>
+            <li>Sao chép tệp (Copy &amp; Paste) vào <code>TaiLieu</code>.</li>
+            <li>Di chuyển tệp <code>DiChuyen.txt</code> (Cut &amp; Paste).</li>
+            <li>Xoá tệp vào Thùng rác (Recycle Bin).</li>
+            <li>Xoá vĩnh viễn bằng <code>Shift + Delete</code>.</li>
+            <li>Khôi phục tệp từ Thùng rác bằng Restore.</li>
+          </ol>
+        </div>
+      </div>
+      <p><strong>Điều rút ra:</strong> Copy giữ lại bản gốc, Cut thì chuyển tệp sang vị trí mới; xoá thường còn khôi phục được, còn <code>Shift + Delete</code> thì không. Hiểu rõ khác biệt này giúp tránh mất dữ liệu.</p>
+      <div class="button-row">
+        <a class="button button--dark" href="assets/bao-cao/bai-1.pdf" download="BaoCao_Bai1_ThieuThiPhuongAnh_25032651.pdf">⬇ Tải báo cáo bài 1 (PDF)</a>
+      </div>
+      <details class="pdf-viewer" data-pdf="assets/bao-cao/bai-1.pdf">
+        <summary class="button button--sky">Đọc báo cáo bài 1 ngay trên trang</summary>
+        <div class="pdf-viewer__body">
+          <iframe title="Báo cáo bài tập 1 (PDF)" loading="lazy"></iframe>
+          <p class="pdf-viewer__actions"><a href="assets/bao-cao/bai-1.pdf" target="_blank" rel="noopener">Mở toàn màn hình</a></p>
+        </div>
+      </details>
+    </article>
+
+    <!-- ============ BÀI 2 ============ -->
+    <article class="task card" id="bai-2" aria-labelledby="t2" data-reveal>
+      <header class="task__head">
+        <span class="task__badge" aria-hidden="true">2</span>
+        <div>
+          <h2 id="t2">Tìm kiếm và đánh giá thông tin học thuật</h2>
+          <p class="task__source">Bài 2 · Mục 2.4 · Khai thác dữ liệu và thông tin</p>
+        </div>
+      </header>
+      <p class="task__goal"><strong>Chủ đề:</strong> Bảo tồn và phát huy giá trị dân ca Quan họ Bắc Ninh trong đời sống hiện nay. Quan họ được UNESCO ghi danh năm 2009.</p>
+      <div class="task__body">
+        <div class="grid grid--2">
+          <div class="stack">
+            <h3>Từ khoá và nguồn tìm kiếm</h3>
+            <p><em>dân ca Quan họ Bắc Ninh, bảo tồn di sản phi vật thể, không gian văn hoá Bắc Ninh, Quan Ho folk songs, intangible cultural heritage Vietnam, community heritage preservation.</em></p>
+            <ul class="bullets">
+              <li><strong>Cơ sở dữ liệu học thuật, thư viện:</strong> Đại học Văn hoá Hà Nội, ANU.</li>
+              <li><strong>Tạp chí khoa học:</strong> ĐHSP Hà Nội 2, ĐHQG Hà Nội, Đại học Cần Thơ, tạp chí quốc tế.</li>
+              <li><strong>Sách chuyên khảo</strong> về bảo tồn di sản.</li>
+              <li><strong>Nguồn mở chính thống:</strong> trang UNESCO và Công ước 2003.</li>
+            </ul>
+          </div>
+          <div class="stack">
+            <h3>Bốn tiêu chí đánh giá</h3>
+            <ol class="steps">
+              <li><strong>Tác giả / đơn vị xuất bản</strong></li>
+              <li><strong>Phương pháp</strong> nghiên cứu hoặc cách biên soạn</li>
+              <li><strong>Trích dẫn:</strong> DOI, ISBN, tài liệu tham khảo, đường dẫn gốc</li>
+              <li><strong>Tính mới</strong> và mức phù hợp với đề tài</li>
+            </ol>
+            <p>Kết quả: <strong>10 tài liệu</strong> gồm 6 bài báo khoa học, 2 sách và 2 tài liệu mở chính thống; 5 nguồn xếp mức <em>Cao</em>, 5 nguồn mức <em>Khá</em>.</p>
+          </div>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <caption>Xếp hạng độ tin cậy 10 tài liệu (rút gọn)</caption>
+            <thead><tr><th scope="col">STT</th><th scope="col">Nguồn</th><th scope="col">Nhận xét chính</th><th scope="col">Mức</th></tr></thead>
+            <tbody>
+              <tr><td>1</td><th scope="row">UNESCO (2009)</th><td>Hồ sơ ghi danh chính thức, có mã hồ sơ 00183.</td><td>Cao</td></tr>
+              <tr><td>2</td><th scope="row">UNESCO (2003)</th><td>Công ước nêu khái niệm và nguyên tắc bảo vệ di sản phi vật thể.</td><td>Cao</td></tr>
+              <tr><td>3</td><th scope="row">Cao Thị Hải Bắc (2020)</th><td>Tạp chí Nghiên cứu Nước ngoài, so sánh làng Bắc Ninh và Hahoe (Hàn Quốc).</td><td>Cao</td></tr>
+              <tr><td>4</td><th scope="row">Vương Thị Thanh Nhàn (2015)</th><td>VNU Journal of Foreign Studies, về dịch thuật ngữ dân ca Quan họ.</td><td>Cao</td></tr>
+              <tr><td>5</td><th scope="row">Smith (2006)</th><td>Sách <em>Uses of Heritage</em>, Routledge; có ISBN, DOI.</td><td>Cao</td></tr>
+              <tr><td>6</td><th scope="row">Nguyễn Thị Kim Oanh (2025)</th><td>Thực trạng và giải pháp bảo tồn; sát đề tài nhưng phần khảo sát chưa rõ.</td><td>Khá</td></tr>
+              <tr><td>7</td><th scope="row">Cao Mỹ Khanh &amp; Nguyễn Đức Toàn (2016)</th><td>Khai thác di sản phi vật thể trong du lịch; dùng để so sánh.</td><td>Khá</td></tr>
+              <tr><td>8</td><th scope="row">Viện Văn hoá Nghệ thuật Việt Nam (2009)</th><td>Tập hợp kiến thức về bảo tồn di sản; cần đối chiếu quy định mới.</td><td>Khá</td></tr>
+              <tr><td>9</td><th scope="row">Goh &amp; Yeoman (2021)</th><td>Nghiên cứu Yên Tử; mẫu phỏng vấn nhỏ, không về Quan họ.</td><td>Khá</td></tr>
+              <tr><td>10</td><th scope="row">Trần Quốc Việt &amp; Phạm Trang Kha (2024)</th><td>Giáo dục âm nhạc dân gian Việt Nam; cần kiểm chứng chất lượng tạp chí.</td><td>Khá</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><strong>Điều rút ra:</strong> nguồn của UNESCO phù hợp để kiểm tra thông tin chính thức, còn các bài của Cao Thị Hải Bắc và Vương Thị Thanh Nhàn giúp hiểu không gian sinh hoạt và cách giới thiệu giá trị văn hoá. Nghiên cứu ở nơi khác chỉ dùng để tham khảo, không thay cho thực trạng ở Bắc Ninh.</p>
+        <figure style="margin:0">
+          <img src="assets/anh/bai2-toan-tu-tim-kiem.png" alt="Kết quả Google cho truy vấn quan họ Bắc Ninh site:edu.vn filetype:pdf, gồm các tệp PDF từ thinhquang.edu.vn, huc.edu.vn, sjsh.hpu2.edu.vn và hau.edu.vn" width="1483" height="809" loading="lazy" style="border-radius:var(--r-card);border:1px solid var(--color-line);margin-inline:auto">
+          <figcaption>Tìm kiếm nâng cao trên Google: <code>quan họ Bắc Ninh site:edu.vn filetype:pdf</code></figcaption>
+        </figure>
+        <figure style="margin:0">
+          <img src="assets/anh/bai2-toan-tu-intitle.png" alt="Kết quả Google cho truy vấn &quot;quan họ&quot; intitle:&quot;bảo tồn&quot; site:edu.vn, các kết quả đầu đều từ sjsh.hpu2.edu.vn về bảo tồn và phát huy giá trị di sản văn hoá dân ca Quan họ Bắc Ninh" width="1392" height="799" loading="lazy" style="border-radius:var(--r-card);border:1px solid var(--color-line);margin-inline:auto">
+          <figcaption>Thu hẹp thêm bằng cụm từ chính xác và tiêu đề: <code>"quan họ" intitle:"bảo tồn" site:edu.vn</code></figcaption>
+        </figure>
+        <div class="grid grid--2">
+          <div class="card card--sky">
+            <h3>Bốn toán tử đã dùng</h3>
+            <ul class="bullets">
+              <li><code>site:edu.vn</code> giới hạn kết quả trong các trang giáo dục của Việt Nam, ưu tiên nguồn có cơ quan chịu trách nhiệm.</li>
+              <li><code>filetype:pdf</code> chỉ lấy tài liệu dạng PDF như bài báo, giáo trình, đề tài, thường đầy đủ hơn trang tin ngắn.</li>
+              <li><code>"quan họ"</code> (dấu ngoặc kép) bắt buộc đúng cụm từ, tránh kết quả chỉ chứa từng chữ rời.</li>
+              <li><code>intitle:"bảo tồn"</code> yêu cầu cụm “bảo tồn” nằm trong tiêu đề, giúp chọn đúng bài bàn về chủ đề bảo tồn.</li>
+            </ul>
+          </div>
+          <div class="card card--mint">
+            <h3>Kết quả và nhận xét</h3>
+            <p>Các kết quả đầu đến từ trang của Trường ĐH Văn hoá Hà Nội (bài về biến đổi văn hoá Quan họ, 2018), tạp chí của ĐHSP Hà Nội 2 (bài về bảo tồn và phát huy giá trị dân ca Quan họ) và một số trường khác. Khi thêm <code>intitle:</code> và dấu ngoặc kép, các kết quả đầu đều tập trung vào bài “Bảo tồn và phát huy giá trị di sản văn hoá dân ca Quan họ Bắc Ninh” trên tạp chí của ĐHSP Hà Nội 2, đúng chủ đề của bài. Nhờ bộ lọc, mình nhanh chóng thấy được tài liệu học thuật thay vì bài đăng mạng xã hội; sau đó mình đối chiếu tác giả, nơi xuất bản và trích dẫn theo bốn tiêu chí ở trên.</p>
+          </div>
+        </div>
+        <div class="button-row">
+        <a class="button button--dark" href="assets/bao-cao/bai-2.pdf" download="BaoCao_Bai2_ThieuThiPhuongAnh_25032651.pdf">⬇ Tải báo cáo bài 2 (PDF)</a>
+      </div>
+      <details class="pdf-viewer" data-pdf="assets/bao-cao/bai-2.pdf">
+        <summary class="button button--sky">Đọc báo cáo bài 2 ngay trên trang</summary>
+        <div class="pdf-viewer__body">
+          <iframe title="Báo cáo bài tập 2 (PDF)" loading="lazy"></iframe>
+          <p class="pdf-viewer__actions"><a href="assets/bao-cao/bai-2.pdf" target="_blank" rel="noopener">Mở toàn màn hình</a></p>
+        </div>
+      </details>
+      </div>
+    </article>
+
+    <!-- ============ BÀI 3 ============ -->
+    <article class="task card" id="bai-3" aria-labelledby="t3" data-reveal>
+      <header class="task__head">
+        <span class="task__badge" aria-hidden="true">3</span>
+        <div>
+          <h2 id="t3">Viết prompt hiệu quả cho các tác vụ học tập</h2>
+          <p class="task__source">Bài 3 · Mục 3.4 · Tổng quan về trí tuệ nhân tạo</p>
+        </div>
+      </header>
+      <p class="task__goal"><strong>Mục tiêu:</strong> so sánh prompt <em>cơ bản</em>, <em>cải tiến</em> và <em>nâng cao</em> trên ba tác vụ học tập trong ngành Văn hoá học.</p>
+      <div class="task__body">
+        <div class="grid grid--3">
+          <div class="card card--sky">
+            <h3>1 · Tóm tắt bài đọc</h3>
+            <p><small>Phạm Thanh Thôi (2014), nghiên cứu đa ngành về lễ hội.</small></p>
+          </div>
+          <div class="card card--sky">
+            <h3>2 · Giải thích khái niệm</h3>
+            <p><small>Di sản văn hoá phi vật thể, đối chiếu Điều 2 Công ước UNESCO 2003.</small></p>
+          </div>
+          <div class="card card--sky">
+            <h3>3 · Bộ câu hỏi ôn tập</h3>
+            <p><small>Lễ hội truyền thống và biến đổi văn hoá.</small></p>
+          </div>
+        </div>
+
+        <div class="grid grid--2">
+          <div class="prompt-box prompt-box--bad">
+            <h4>Prompt cơ bản · ví dụ</h4>
+            <p>“Giải thích di sản văn hoá phi vật thể là gì.”</p>
+            <p><small>Không có đối tượng người đọc, độ dài hay nguồn đối chiếu; thiếu điều kiện UNESCO.</small></p>
+          </div>
+          <div class="prompt-box prompt-box--good">
+            <h4>Prompt nâng cao · ví dụ</h4>
+            <p>“Đóng vai giảng viên Văn hoá học… giải thích bằng ngôn ngữ dễ hiểu trong 4 phần: định nghĩa, đặc điểm, ví dụ đối chiếu, câu hỏi tự kiểm tra. Phân biệt tri thức/thực hành thủ công với sản phẩm vật chất làm ra…”</p>
+            <p><small>Đặt vai trò, cấu trúc đầu ra, ví dụ mẫu và yêu cầu kiểm tra.</small></p>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <caption>Chấm 9 prompt theo 4 tiêu chí, mỗi tiêu chí 0–2 điểm (tối đa 8)</caption>
+            <thead><tr><th scope="col">Tác vụ</th><th scope="col">Cấp độ</th><th scope="col">Đ</th><th scope="col">ĐĐ</th><th scope="col">CT</th><th scope="col">SD</th><th scope="col">Tổng</th></tr></thead>
+            <tbody>
+              <tr><th scope="row" rowspan="3">Tóm tắt</th><td>Cơ bản</td><td>1</td><td>1</td><td>1</td><td>0</td><td>3/8</td></tr>
+              <tr><td>Cải tiến</td><td>2</td><td>2</td><td>2</td><td>1</td><td>7/8</td></tr>
+              <tr><td>Nâng cao</td><td>2</td><td>2</td><td>2</td><td>2</td><td>8/8</td></tr>
+              <tr><th scope="row" rowspan="3">Khái niệm</th><td>Cơ bản</td><td>1</td><td>1</td><td>0</td><td>0</td><td>2/8</td></tr>
+              <tr><td>Cải tiến</td><td>2</td><td>2</td><td>2</td><td>1</td><td>7/8</td></tr>
+              <tr><td>Nâng cao</td><td>2</td><td>2</td><td>2</td><td>2</td><td>8/8</td></tr>
+              <tr><th scope="row" rowspan="3">Ôn tập</th><td>Cơ bản</td><td>1</td><td>1</td><td>0</td><td>0</td><td>2/8</td></tr>
+              <tr><td>Cải tiến</td><td>2</td><td>2</td><td>2</td><td>1</td><td>7/8</td></tr>
+              <tr><td>Nâng cao</td><td>2</td><td>2</td><td>2</td><td>2</td><td>8/8</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><small>Đ: đúng trọng tâm · ĐĐ: đầy đủ · CT: rõ cấu trúc · SD: có thể sử dụng/kiểm chứng. Điểm do mình đánh giá dựa trên phản hồi mẫu, không phải phép đo thống kê. Hình giao diện trong báo cáo là mô phỏng.</small></p>
+
+        <div>
+          <h3>Năm nguyên tắc viết prompt rút ra</h3>
+          <ol class="steps">
+            <li><strong>Nêu đúng mục tiêu và đối tượng:</strong> yêu cầu AI làm gì, cho ai, trong bối cảnh môn học nào.</li>
+            <li><strong>Cung cấp nguồn và giới hạn thông tin:</strong> bắt buộc dựa vào tài liệu và ghi “chưa đủ thông tin” nếu thiếu căn cứ.</li>
+            <li><strong>Quy định đầu ra đo được:</strong> số ý, độ dài, tiêu đề, bảng, mức độ khó, đáp án hoặc thang điểm.</li>
+            <li><strong>Dùng vai trò và ví dụ chọn lọc:</strong> hướng dẫn cách trình bày nhưng không thay thế yêu cầu nội dung chính.</li>
+            <li><strong>Thử, so sánh, chỉnh sửa:</strong> tự đọc lại, đối chiếu nguồn, phát hiện lỗi và cập nhật prompt sau mỗi lần thử.</li>
+          </ol>
+        </div>
+        <div class="button-row">
+        <a class="button button--dark" href="assets/bao-cao/bai-3.pdf" download="BaoCao_Bai3_ThieuThiPhuongAnh_25032651.pdf">⬇ Tải báo cáo bài 3 (PDF)</a>
+      </div>
+      <details class="pdf-viewer" data-pdf="assets/bao-cao/bai-3.pdf">
+        <summary class="button button--sky">Đọc báo cáo bài 3 ngay trên trang</summary>
+        <div class="pdf-viewer__body">
+          <iframe title="Báo cáo bài tập 3 (PDF)" loading="lazy"></iframe>
+          <p class="pdf-viewer__actions"><a href="assets/bao-cao/bai-3.pdf" target="_blank" rel="noopener">Mở toàn màn hình</a></p>
+        </div>
+      </details>
+      </div>
+    </article>
+
+    <!-- ============ BÀI 4 ============ -->
+    <article class="task card" id="bai-4" aria-labelledby="t4" data-reveal>
+      <header class="task__head">
+        <span class="task__badge" aria-hidden="true">4</span>
+        <div>
+          <h2 id="t4">Sử dụng công cụ hợp tác trực tuyến cho dự án nhóm</h2>
+          <p class="task__source">Bài 4 · Mục 4.4 · Giao tiếp và hợp tác trong môi trường số · Tuần 26/10 – 01/11/2026</p>
+        </div>
+      </header>
+      <p class="task__goal"><strong>Dự án nhóm:</strong> <em>Tìm hiểu lễ hội truyền thống Việt Nam và ý nghĩa đối với giới trẻ.</em> Phần việc cá nhân: tìm tài liệu, viết mục “Nguồn gốc và ý nghĩa”, góp ý và sắp xếp tệp chung.</p>
+      <div class="task__body">
+        <div class="table-wrap">
+          <table>
+            <caption>Bốn công cụ và vai trò</caption>
+            <thead><tr><th scope="col">Công cụ</th><th scope="col">Mục đích</th><th scope="col">Hoạt động cá nhân</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Trello</th><td>Quản lý nhiệm vụ</td><td>Nhận phần việc, đặt hạn, theo dõi checklist, cập nhật tiến độ.</td></tr>
+              <tr><th scope="row">Google Docs</th><td>Soạn thảo cộng tác</td><td>Viết phần nội dung được giao, nhận xét và chỉnh sửa trực tiếp.</td></tr>
+              <tr><th scope="row">Google Drive</th><td>Lưu trữ, chia sẻ</td><td>Tạo cấu trúc thư mục, đặt tên tệp, phân quyền truy cập.</td></tr>
+              <tr><th scope="row">Google Chat</th><td>Trao đổi nhóm</td><td>Hỏi ý kiến, phản hồi góp ý, gửi đường dẫn, báo tiến độ.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="grid grid--2">
+          <div class="stack">
+            <h3>Quy trình trên Trello</h3>
+            <p>Bảng gồm bốn cột: <em>Cần làm → Đang thực hiện → Chờ góp ý → Hoàn thành</em>. Mỗi thẻ ghi nhiệm vụ, người phụ trách, hạn và checklist.</p>
+            <ul class="timeline">
+              <li><strong>27/10</strong> · Nhận nhiệm vụ, tạo checklist, đặt hạn</li>
+              <li><strong>29/10</strong> · Cập nhật checklist và trạng thái</li>
+              <li><strong>30–31/10</strong> · Đính kèm tài liệu, phản hồi góp ý</li>
+              <li><strong>01/11</strong> · Chuyển sang Hoàn thành, chuẩn bị báo cáo</li>
+            </ul>
+          </div>
+          <div class="stack">
+            <h3>Tổ chức tài nguyên trên Drive</h3>
+            <pre class="tree" aria-label="Cấu trúc thư mục Drive"><code>Du_an_Le_hoi_Viet/
+├── 01_Tai_lieu/
+├── 02_Noi_dung/
+├── 03_Minh_chung/
+├── 04_Bao_cao/
+├── Noi_dung_le_hoi_v2.docx
+└── Nhat_ky_cong_viec.xlsx</code></pre>
+            <p>Quy tắc: thư mục đánh số theo công dụng; tên tệp có chủ đề và phiên bản (<code>_v2</code>); nhật ký có tên riêng. Quyền <em>Người chỉnh sửa</em> chỉ cấp cho người cần sửa, người còn lại là <em>Người xem</em>.</p>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <caption>Đánh giá hiệu quả và khó khăn</caption>
+            <thead><tr><th scope="col">Công cụ</th><th scope="col">Điểm thuận tiện</th><th scope="col">Khó khăn và cách khắc phục</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Trello</th><td>Nhìn rõ việc cần làm, hạn và tiến độ.</td><td>Dễ quên cập nhật thẻ → đặt lịch xem bảng đầu và cuối ngày.</td></tr>
+              <tr><th scope="row">Google Docs</th><td>Nhiều người góp ý trực tiếp, không phải gửi nhiều bản.</td><td>Sửa chồng nội dung → phân chia mục, dùng nhận xét và lịch sử phiên bản.</td></tr>
+              <tr><th scope="row">Google Drive</th><td>Tìm tệp nhanh, chia sẻ dễ.</td><td>Nhầm tên hoặc sai quyền → thống nhất cách đặt tên, kiểm tra quyền chia sẻ.</td></tr>
+              <tr><th scope="row">Google Chat</th><td>Hỏi và phản hồi nhanh, lưu lịch sử trao đổi.</td><td>Tin nhắn dễ trôi → ghi rõ chủ đề và ghim thông tin quan trọng.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><strong>Điều rút ra:</strong> Trello giúp biết <em>phải làm gì</em>, Docs là nơi <em>thực hiện nội dung</em>, Drive giúp <em>lưu trữ đúng chỗ</em>, Chat giúp <em>trao đổi khi vấn đề</em> phát sinh.</p>
+        <p><small>Các hình trong báo cáo là ảnh minh hoạ ghi “mẫu thực hành”; hãy thay bằng ảnh chụp thật của nhóm nếu bạn có.</small></p>
+        <div class="button-row">
+        <a class="button button--dark" href="assets/bao-cao/bai-4.pdf" download="BaoCao_Bai4_ThieuThiPhuongAnh_25032651.pdf">⬇ Tải báo cáo bài 4 (PDF)</a>
+      </div>
+      <details class="pdf-viewer" data-pdf="assets/bao-cao/bai-4.pdf">
+        <summary class="button button--sky">Đọc báo cáo bài 4 ngay trên trang</summary>
+        <div class="pdf-viewer__body">
+          <iframe title="Báo cáo bài tập 4 (PDF)" loading="lazy"></iframe>
+          <p class="pdf-viewer__actions"><a href="assets/bao-cao/bai-4.pdf" target="_blank" rel="noopener">Mở toàn màn hình</a></p>
+        </div>
+      </details>
+      </div>
+    </article>
+
+    <!-- ============ BÀI 5 ============ -->
+    <article class="task card" id="bai-5" aria-labelledby="t5" data-reveal>
+      <header class="task__head">
+        <span class="task__badge" aria-hidden="true">5</span>
+        <div>
+          <h2 id="t5">Sử dụng AI tạo sinh để hỗ trợ sáng tạo nội dung</h2>
+          <p class="task__source">Bài 5 · Mục 5.4 · Sáng tạo nội dung số</p>
+        </div>
+      </header>
+      <p class="task__goal"><strong>Sản phẩm:</strong> infographic dọc <em>“Đông Hồ – Sắc màu tranh dân gian”</em> giới thiệu nghề làm tranh Đông Hồ tới sinh viên. Nghề này được UNESCO ghi danh vào Danh sách di sản cần bảo vệ khẩn cấp năm 2025.</p>
+      <div class="task__body grid grid--2">
+        <figure class="stack" style="margin:0">
+          <img src="assets/bao-cao/dong-ho-infographic.png" alt="Infographic Đông Hồ – Sắc màu tranh dân gian: tay nghệ nhân in tranh bằng ván khắc gỗ, chậu màu tự nhiên và dòng chữ UNESCO ghi danh năm 2025" width="800" height="1200" loading="lazy" style="border-radius:var(--r-card);border:1px solid var(--color-line);margin-inline:auto;max-height:44rem;width:auto">
+          <figcaption>Sản phẩm cuối cùng: infographic “Đông Hồ – Sắc màu tranh dân gian”.</figcaption>
+        </figure>
+        <div class="stack">
+          <h3>Quy trình sáng tạo</h3>
+          <ol class="steps">
+            <li><strong>Ý tưởng với ChatGPT:</strong> chọn thông điệp ba điểm nhấn: bản khắc gỗ, giấy điệp và màu từ thiên nhiên, ý nghĩa bảo vệ và truyền dạy nghề.</li>
+            <li><strong>Hình nền với công cụ tạo ảnh AI:</strong> mô tả tay nghệ nhân in bằng ván khắc gỗ, màu tự nhiên, nền giấy có khoảng trống cho tiêu đề.</li>
+            <li><strong>Bố cục và chữ do mình thực hiện:</strong> chữ tiếng Việt đặt thủ công để tránh lỗi dấu, tinh chỉnh độ tương phản, rút ngắn câu, thêm mốc 2025.</li>
+            <li><strong>Kiểm chứng:</strong> đối chiếu thông tin với trang UNESCO và Cục Du lịch Quốc gia Việt Nam.</li>
+          </ol>
+          <h3>Đóng góp của cá nhân</h3>
+          <p>Mình xây dựng lại tiêu đề, chia mức độ quan trọng của thông tin, chọn bảng màu nâu, vàng, đỏ gạch gần với vật liệu truyền thống và bố trí hình ảnh quanh hoạt động in mộc bản. Mình cũng bỏ các câu quá dài và kiểm tra lại thông tin trước khi đăng.</p>
+          <h3>Vai trò của AI và điều cần cân nhắc</h3>
+          <ul class="bullets">
+            <li>AI tiết kiệm thời gian tìm hướng thể hiện và dựng bản hình đầu tiên.</li>
+            <li>Hình tạo sinh mang tính minh hoạ, không phải ảnh chụp thực địa, nên không dùng thay cho tư liệu dân tộc học.</li>
+            <li>Tôn trọng quyền của nghệ nhân và cộng đồng; không sao chép nguyên mẫu tác phẩm khi chưa được phép.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="button-row">
+        <a class="button button--dark" href="assets/bao-cao/bai-5.pdf" download="BaoCao_Bai5_ThieuThiPhuongAnh_25032651.pdf">⬇ Tải báo cáo bài 5 (PDF)</a>
+      </div>
+      <details class="pdf-viewer" data-pdf="assets/bao-cao/bai-5.pdf">
+        <summary class="button button--sky">Đọc báo cáo bài 5 ngay trên trang</summary>
+        <div class="pdf-viewer__body">
+          <iframe title="Báo cáo bài tập 5 (PDF)" loading="lazy"></iframe>
+          <p class="pdf-viewer__actions"><a href="assets/bao-cao/bai-5.pdf" target="_blank" rel="noopener">Mở toàn màn hình</a></p>
+        </div>
+      </details>
+    </article>
+
+    <!-- ============ BÀI 6 ============ -->
+    <article class="task card" id="bai-6" aria-labelledby="t6" data-reveal>
+      <header class="task__head">
+        <span class="task__badge" aria-hidden="true">6</span>
+        <div>
+          <h2 id="t6">Sử dụng AI có trách nhiệm trong học tập và nghiên cứu</h2>
+          <p class="task__source">Bài 6 · Mục 6.4 · An toàn và liêm chính học thuật</p>
+        </div>
+      </header>
+      <p class="task__goal"><strong>Nhiệm vụ thực hành:</strong> xây dựng dàn ý bài thuyết trình 6 phút về <em>“Bảo tồn di sản văn hoá trong môi trường số”</em>, dùng AI để gợi ý và rà soát, mọi thông tin quan trọng đều được kiểm chứng.</p>
+      <div class="task__body">
+        <div class="table-wrap">
+          <table>
+            <caption>Định hướng của Trường ĐH Khoa học Xã hội và Nhân văn (Khung năng lực AI) và cách áp dụng</caption>
+            <thead><tr><th scope="col">Nội dung cần lưu ý</th><th scope="col">Cách áp dụng trong bài</th></tr></thead>
+            <tbody>
+              <tr><td>Hiểu giới hạn của AI</td><td>Không mặc định câu trả lời AI là chính xác.</td></tr>
+              <tr><td>Liêm chính và minh bạch</td><td>Ghi lại prompt, kiểm tra bài và trình bày phần AI đã hỗ trợ.</td></tr>
+              <tr><td>Bản quyền, thông tin cá nhân</td><td>Kiểm tra nguồn ảnh, tài liệu; không nhập dữ liệu nhạy cảm.</td></tr>
+              <tr><td>Tư duy độc lập</td><td>Đưa ra đánh giá cá nhân thay vì sao chép nguyên văn.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="grid grid--2">
+          <div class="card card--sky">
+            <h3>Đánh giá và chỉnh sửa đầu ra AI</h3>
+            <ul class="bullets">
+              <li>“Công nghệ số đã thay thế hoàn toàn cách bảo tồn truyền thống” → <em>“Công nghệ số mở thêm những cách tiếp cận, bên cạnh hoạt động bảo tồn trực tiếp.”</em></li>
+              <li>“Tất cả bảo tàng đã có bộ sưu tập trực tuyến” → chỉ nêu ví dụ có tên dự án và nguồn xác minh.</li>
+              <li>“AI có thể tự bảo vệ di sản” → AI hỗ trợ xử lý tư liệu; con người vẫn chịu trách nhiệm đánh giá.</li>
+            </ul>
+          </div>
+          <div class="card card--mint">
+            <h3>Ba vấn đề đạo đức đã phân tích</h3>
+            <ul class="bullets">
+              <li><strong>Ranh giới giữa hỗ trợ và gian lận học thuật:</strong> AI nên hỗ trợ bước chuẩn bị chứ không thay suy nghĩ và đánh giá.</li>
+              <li><strong>Bản quyền và trích dẫn:</strong> AI đôi khi đưa ra tên tác giả, năm hoặc đường dẫn không chính xác nên không xem là tài liệu tham khảo.</li>
+              <li><strong>Kỹ năng và quyền riêng tư:</strong> lạm dụng AI làm yếu kỹ năng tìm kiếm; không nhập dữ liệu phỏng vấn cá nhân.</li>
+            </ul>
+          </div>
+        </div>
+
+        <h3>Bảy nguyên tắc cá nhân</h3>
+        <ol class="principles">
+          <li><div><strong>Rõ mục đích.</strong> Chỉ hỏi AI khi biết mình cần tìm gì.</div></li>
+          <li><div><strong>Tự học là chính.</strong> AI hỗ trợ, không làm thay bài của mình.</div></li>
+          <li><div><strong>Kiểm chứng nguồn.</strong> Kiểm tra thông tin qua tài liệu đáng tin.</div></li>
+          <li><div><strong>Minh bạch.</strong> Ghi công cụ và cách mình đã sử dụng.</div></li>
+          <li><div><strong>Tôn trọng bản quyền.</strong> Ghi tên tác giả, tránh sao chép.</div></li>
+          <li><div><strong>Giữ dữ liệu riêng tư.</strong> Không gửi thông tin cá nhân nhạy cảm.</div></li>
+          <li><div><strong>Tự chịu trách nhiệm.</strong> Đọc lại, sửa và quyết định bản cuối.</div></li>
+        </ol>
+
+        <figure style="margin:0">
+          <img src="assets/bao-cao/7-nguyen-tac-ai.png" alt="Infographic 7 nguyên tắc dùng AI có trách nhiệm: rõ mục đích, tự học là chính, kiểm chứng nguồn, minh bạch, tôn trọng bản quyền, giữ dữ liệu riêng tư, tự chịu trách nhiệm" width="800" height="1100" loading="lazy" style="border-radius:var(--r-card);border:1px solid var(--color-line);margin-inline:auto;max-height:44rem;width:auto">
+          <figcaption>Infographic “7 nguyên tắc dùng AI có trách nhiệm” do mình thiết kế.</figcaption>
+        </figure>
+        <p><small>Tài liệu tham khảo: Trường ĐH KHXH&amp;NV, Khung năng lực AI dành cho người học (2025) · UNESCO (2023), <em>Guidance for generative AI in education and research</em> · USSH (2026), <em>Từ khung năng lực đến giảng đường: Định hình cách sử dụng AI có trách nhiệm trong học tập và nghiên cứu</em>.</small></p>
+        <div class="button-row">
+        <a class="button button--dark" href="assets/bao-cao/bai-6.pdf" download="BaoCao_Bai6_ThieuThiPhuongAnh_25032651.pdf">⬇ Tải báo cáo bài 6 (PDF)</a>
+      </div>
+      <details class="pdf-viewer" data-pdf="assets/bao-cao/bai-6.pdf">
+        <summary class="button button--sky">Đọc báo cáo bài 6 ngay trên trang</summary>
+        <div class="pdf-viewer__body">
+          <iframe title="Báo cáo bài tập 6 (PDF)" loading="lazy"></iframe>
+          <p class="pdf-viewer__actions"><a href="assets/bao-cao/bai-6.pdf" target="_blank" rel="noopener">Mở toàn màn hình</a></p>
+        </div>
+      </details>
+      </div>
+    </article>
+
+    <div class="button-row" style="justify-content:center;margin-top:var(--s-6)" data-reveal>
+      <a class="button button--ghost" href="index.html">← Giới thiệu</a>
+      <a class="button button--dark" href="tong-ket.html">Đến trang tổng kết →</a>
+    </div>
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>© 2026 Thiều Thị Phương Anh · MSV 25032651 · Ngành Văn hoá học</p>
+    <p><a href="index.html">Giới thiệu</a> · <a href="bai-tap.html">Bài tập</a> · <a href="tong-ket.html">Tổng kết</a></p>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
