@@ -297,3 +297,9 @@ code { font: 500 .9em ui-monospace, Consolas, monospace; background: var(--color
 .pdf-viewer iframe { display: block; width: 100%; height: min(80vh, 60rem); min-height: 28rem; border: 0; }
 .pdf-viewer__actions { padding: var(--s-2) var(--s-3); font-size: var(--fs-small); background: var(--color-sky-tint); }
 @media print { .pdf-viewer__body { display: none; } .pdf-viewer > summary { display: none; } }
+
+/* Thẻ chia hai cột: chữ + hình minh hoạ */
+.card--split { display: grid; grid-template-columns: 1fr auto; gap: var(--s-5); align-items: center; }
+.card--split .lead { max-width: none; }
+.card__art { width: clamp(9rem, 20vw, 15rem); }
+@media (max-width: 40rem) { .card--split { grid-template-columns: 1fr; justify-items: center; } }
